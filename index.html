@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Habesha Motors | Buy Your Dream Car</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                HABESHA <span>MOTORS</span>
+            </a>
+
+            
+<ul class="nav-links">
+    <li>
+        <a href="#home" data-en="Home" data-am="መነሻ">Home</a>
+    </li>
+
+    <li>
+        <a href="#cars" data-en="Browse Cars" data-am="መኪኖችን ይመልከቱ">Browse Cars</a>
+    </li>
+
+    <li>
+        <a href="#about" data-en="About Us" data-am="ስለ እኛ">About Us</a>
+    </li>
+
+    <li>
+        <a href="#contact" data-en="Contact" data-am="ያግኙን">Contact</a>
+    </li>
+</ul>
+
+<a href="#cars" class="nav-button"
+   data-en="Explore Cars"
+   data-am="መኪኖችን ይመልከቱ">
+    Explore Cars
+</a>
+
+<select id="languageSwitcher" class="language-switcher">
+    <option value="en">English</option>
+    <option value="am">አማርኛ</option>
+</select>
+
+        </nav>
+    </header>
+   
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <p class="hero-subtitle"
+           data-en="WELCOME TO HABESHA MOTORS"
+           data-am="ወደ ሀበሻ ሞተርስ እንኳን በደህና መጡ">
+            WELCOME TO HABESHA MOTORS
+        </p>
+
+        <h1>
+            <span data-en="Find Your Perfect"
+                  data-am="የህልምዎን">Find Your Perfect</span>
+            <span data-en="Dream Car"
+                  data-am="መኪና ያግኙ">Dream Car</span>
+        </h1>
+
+        <p class="hero-description"
+           data-en="Discover quality cars at affordable prices. Your next journey starts with us."
+           data-am="ጥራት ያላቸውን መኪኖች በተመጣጣኝ ዋጋ ያግኙ። ቀጣዩ ጉዞዎ ከእኛ ይጀምራል።">
+            Discover quality cars at affordable prices.
+            Your next journey starts with us.
+        </p>
+
+        <a href="#cars" class="main-button"
+           data-en="Browse Available Cars"
+           data-am="የሚገኙ መኪኖችን ይመልከቱ">
+            Browse Available Cars
+        </a>
+
+    </div>
+</section>
+
+
+    <!-- CAR SEARCH SECTION -->
+    <section class="search-section">
+
+        <h2 data-en="Find Your Dream Car" data-am="የህልምዎን መኪና ያግኙ">Find Your Dream Car</h2>
+
+        <form id="searchForm">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by car brand or model"
+            >
+
+            <select id="priceFilter">
+                <option value="">All Prices</option>
+                <option value="1000000">Below 1 Million ETB</option>
+                <option value="2000000">Below 2 Million ETB</option>
+                <option value="3000000">Below 3 Million ETB</option>
+            </select>
+
+            <button type="submit">Search</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- FEATURED CARS SECTION -->
+    <section class="cars-section" id="cars">
+
+        <div class="section-title">
+           <h2 data-en="OUR COLLECTION" data-am="የመኪናዎቻችን ስብስብ">OUR COLLECTION</h2>
+
+<h1 data-en="Featured Cars" data-am="ተመራጭ መኪናዎች">Featured Cars</h1>
+        <p data-en="Explore some of our available vehicles." data-am="ያሉንን መኪኖች ይመልከቱ።">Explore some of our available vehicles.</p>
+        </div>
+<div class="category-filters">
+
+    <button class="category-btn active"
+        data-category="all"
+        data-en="All Cars"
+        data-am="ሁሉም መኪኖች">
+        All Cars
+    </button>
+
+    <button class="category-btn"
+        data-category="modern"
+        data-en="Modern Models"
+        data-am="ዘመናዊ ሞዴሎች">
+        Modern Models
+    </button>
+
+    <button class="category-btn"
+        data-category="old"
+        data-en="Old Models"
+        data-am="የቆዩ ሞዴሎች">
+        Old Models
+    </button>
+
+</div>
+        <div class="car-container" id="carContainer">
+
+       
+
+<!-- CAR 1: MERCEDES -->
+<div class="car-card" data-category="modern">
+
+    <div class="car-gallery" data-gallery>
+        <img
+            class="car-gallery-image"
+            src="images/mercedes_c_class_front.png"
+            alt="Mercedes-Benz C-Class front view"
+        >
+
+        <button class="gallery-prev" type="button">❮</button>
+        <button class="gallery-next" type="button">❯</button>
+
+        <span class="gallery-counter">1 / 3</span>
+    </div>
+
+    <div class="car-info">
+        <h3 data-en="Mercedes-Benz C-Class" data-am="መርሴዲስ-ቤንዝ ሲ-ክላስ">
+    Mercedes-Benz C-Class
+</h3>
+
+        <p data-en="Year: 2022" data-am="ዓመት፦ 2022">Year: 2022</p>
+
+        <p data-en="Condition: Excellent" data-am="ሁኔታ፦ በጣም ጥሩ">Condition: Excellent</p>
+
+        <p data-en="Transmission: Automatic" data-am="ማርሽ፦ አውቶማቲክ">Transmission: Automatic</p>
+
+        <h4>3,500,000 ETB</h4>
+
+        <button class="details-button view-details"
+            data-name="Mercedes-Benz C-Class"
+            data-year="2022"
+            data-price="3500000"
+            data-mileage="25,000 km"
+            data-transmission="Automatic"
+            data-fuel="Petrol"
+            data-condition="Excellent"
+            data-image="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800"
+            data-en="View Details"
+            data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+    </div>
+</div>
+
+<!-- CAR 2: TOYOTA CAMRY -->
+<div class="car-card" data-category="modern">
+    
+<div class="car-gallery" data-gallery="camry">
+    <img
+        class="car-gallery-image"
+        src="images/toy3.jpeg"
+        alt="Toyota Camry front view"
+    >
+
+    <button class="gallery-prev" type="button">❮</button>
+    <button class="gallery-next" type="button">❯</button>
+
+    <span class="gallery-counter">1 / 3</span>
+</div>
+
+
+    <div class="car-info">
+        <h3 data-en="Toyota Camry" data-am="ቶዮታ ካምሪ">Toyota Camry</h3>
+
+        <p data-en="Year: 2021" data-am="ዓመት፦ 2021">Year: 2021</p>
+
+        <p data-en="Condition: Good" data-am="ሁኔታ፦ ጥሩ">Condition: Good</p>
+
+        <p data-en="Transmission: Automatic" data-am="ማርሽ፦ አውቶማቲክ">Transmission: Automatic</p>
+
+        <h4>2,800,000 ETB</h4>
+
+        <button class="details-button view-details"
+            data-name="Toyota Camry"
+            data-year="2021"
+            data-price="2800000"
+            data-mileage="30,000 km"
+            data-transmission="Automatic"
+            data-fuel="Petrol"
+            data-condition="Good"
+            data-image="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800"
+            data-en="View Details"
+            data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+    </div>
+</div>
+
+
+<!-- CAR 3: CHEVROLET CAMARO -->
+<div class="car-card" data-category="modern">
+
+    <div class="car-gallery" data-gallery="camaro">
+        <img
+            class="car-gallery-image"
+            src="images/camaro_front.jpg"
+            alt="Chevrolet Camaro front view"
+        >
+
+        <button class="gallery-prev" type="button">❮</button>
+        <button class="gallery-next" type="button">❯</button>
+        <span class="gallery-counter">1 / 3</span>
+    </div>
+
+    <div class="car-info">
+        <h3 data-en="Chevrolet Camaro" data-am="เชvrolet Camaro">Chevrolet Camaro</h3>
+
+        <p>Year: 2023</p>
+        <p>Condition: Excellent</p>
+        <p>Transmission: Automatic</p>
+
+        <h4>Price: Contact us</h4>
+
+        <button class="details-button view-details"
+            data-name="Chevrolet Camaro"
+            data-year="2023"
+            data-price="0"
+            data-mileage="Not specified"
+            data-transmission="Automatic"
+            data-fuel="Petrol"
+            data-condition="Excellent"
+            data-image="images/camaro_front.jpg"
+            data-en="View Details"
+            data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+    </div>
+
+</div>
+
+
+
+<!-- CAR 4: TOYOTA COROLLA -->
+<div class="car-card" data-category="modern">
+
+    <div class="car-gallery" data-gallery="corolla">
+        <img
+            class="car-gallery-image"
+            src="images/corolla_front.jpg"
+            alt="Toyota Corolla front view"
+        >
+
+        <button class="gallery-prev" type="button">❮</button>
+        <button class="gallery-next" type="button">❯</button>
+
+        <span class="gallery-counter">1 / 3</span>
+    </div>
+
+    <div class="car-info">
+
+        <h3 data-en="Toyota Corolla" data-am="ቶዮታ ኮሮላ">
+            Toyota Corolla
+        </h3>
+
+        <p data-en="Year: 2022" data-am="ዓመት፦ 2022">
+            Year: 2022
+        </p>
+
+        <p data-en="Condition: Excellent" data-am="ሁኔታ፦ በጣም ጥሩ">
+            Condition: Excellent
+        </p>
+
+        <p data-en="Transmission: Automatic" data-am="ማርሽ፦ አውቶማቲክ">
+            Transmission: Automatic
+        </p>
+
+        <h4>2,200,000 ETB</h4>
+
+        <button class="details-button view-details"
+            data-name="Toyota Corolla"
+            data-year="2022"
+            data-price="2200000"
+            data-mileage="20,000 km"
+            data-transmission="Automatic"
+            data-fuel="Petrol"
+            data-condition="Excellent"
+            data-image="images/corolla_front.jpg"
+            data-en="View Details"
+            data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+
+    </div>
+</div>
+
+
+
+
+<!-- CAR 5: TOYOTA LAND CRUISER -->
+<div class="car-card" data-category="modern">
+
+    <div class="car-gallery" data-gallery="landcruiser2023">
+
+        <img
+            class="car-gallery-image"
+            src="images/toyota_front.jpg"
+            alt="Toyota Land Cruiser front view"
+        >
+
+        <button class="gallery-prev" type="button">❮</button>
+        <button class="gallery-next" type="button">❯</button>
+
+        <span class="gallery-counter">1 / 3</span>
+    </div>
+
+    <div class="car-info">
+
+        <h3 data-en="toyota Land Cruiser"
+            data-am="ቶዮታ ላንድ ክሩዘር">
+            Toyota Land Cruiser
+        </h3>
+
+        <p>Year: 2023</p>
+        <p>Condition: Excellent</p>
+        <p>Transmission: Automatic</p>
+
+        <h4>Contact us</h4>
+
+        <button class="details-button view-details"
+            data-name="toyota Land Cruiser"
+            data-year="2023"
+            data-price="0"
+            data-mileage="Not specified"
+            data-transmission="Automatic"
+            data-fuel="Diesel"
+            data-condition="Excellent"
+            data-image="images/toyota_front.jpg"
+            data-en="View Details"
+            data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+
+    </div>
+</div>
+
+
+<!-- CAR 6: TOYOTA RAV4 -->
+<div class="car-card" data-category="modern">
+    <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800" alt="Toyota RAV4">
+    <div class="car-info">
+        <h3 data-en="Toyota RAV4" data-am="ቶዮታ ራቭ4">Toyota RAV4</h3>
+        <p data-en="Year: 2022" data-am="ዓመት፦ 2022">Year: 2022</p>
+        <p data-en="Condition: Good" data-am="ሁኔታ፦ ጥሩ">Condition: Good</p>
+        <p data-en="Transmission: Automatic" data-am="ማርሽ፦ አውቶማቲክ">Transmission: Automatic</p>
+        <h4>3,400,000 ETB</h4>
+        <button class="details-button view-details"
+            data-name="Toyota RAV4" data-year="2022"
+            data-price="3400000" data-mileage="22,000 km"
+            data-transmission="Automatic" data-fuel="Petrol"
+            data-condition="Good"
+            data-image="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800"
+            data-en="View Details" data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+    </div>
+</div>
+
+<!-- CAR 7: HYUNDAI TUCSON -->
+<div class="car-card" data-category="modern">
+    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800" alt="Hyundai Tucson">
+    <div class="car-info">
+        <h3 data-en="Hyundai Tucson" data-am="ሀዩንዳይ ቱክሰን">Hyundai Tucson</h3>
+        <p data-en="Year: 2023" data-am="ዓመት፦ 2023">Year: 2023</p>
+        <p data-en="Condition: Excellent" data-am="ሁኔታ፦ በጣም ጥሩ">Condition: Excellent</p>
+        <p data-en="Transmission: Automatic" data-am="ማርሽ፦ አውቶማቲክ">Transmission: Automatic</p>
+        <h4>3,100,000 ETB</h4>
+        <button class="details-button view-details"
+            data-name="Hyundai Tucson" data-year="2023"
+            data-price="3100000" data-mileage="18,000 km"
+            data-transmission="Automatic" data-fuel="Petrol"
+            data-condition="Excellent"
+            data-image="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800"
+            data-en="View Details" data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+    </div>
+</div>
+
+<!-- CAR 8: BMW 3 SERIES -->
+<div class="car-card" data-category="modern">
+    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800" alt="BMW 3 Series">
+    <div class="car-info">
+        <h3 data-en="BMW 3 Series" data-am="ቢኤምደብሊው 3 ሲሪዝ">BMW 3 Series</h3>
+        <p data-en="Year: 2022" data-am="ዓመት፦ 2022">Year: 2022</p>
+        <p data-en="Condition: Excellent" data-am="ሁኔታ፦ በጣም ጥሩ">Condition: Excellent</p>
+        <p data-en="Transmission: Automatic" data-am="ማርሽ፦ አውቶማቲክ">Transmission: Automatic</p>
+        <h4>4,500,000 ETB</h4>
+        <button class="details-button view-details"
+            data-name="BMW 3 Series" data-year="2022"
+            data-price="4500000" data-mileage="16,000 km"
+            data-transmission="Automatic" data-fuel="Petrol"
+            data-condition="Excellent"
+            data-image="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800"
+            data-en="View Details" data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+    </div>
+</div>
+
+<!-- CAR 9: KIA SPORTAGE -->
+<div class="car-card" data-category="modern">
+    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800" alt="Kia Sportage">
+    <div class="car-info">
+        <h3 data-en="Kia Sportage" data-am="ኪያ ስፖርቴጅ">Kia Sportage</h3>
+        <p data-en="Year: 2023" data-am="ዓመት፦ 2023">Year: 2023</p>
+        <p data-en="Condition: Good" data-am="ሁኔታ፦ ጥሩ">Condition: Good</p>
+        <p data-en="Transmission: Automatic" data-am="ማርሽ፦ አውቶማቲክ">Transmission: Automatic</p>
+        <h4>2,900,000 ETB</h4>
+        <button class="details-button view-details"
+            data-name="Kia Sportage" data-year="2023"
+            data-price="2900000" data-mileage="19,000 km"
+            data-transmission="Automatic" data-fuel="Petrol"
+            data-condition="Good"
+            data-image="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800"
+            data-en="View Details" data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+    </div>
+</div>
+
+<!-- OLD MODEL CAR 1: TOYOTA LAND CRUISER -->
+<div class="car-card" data-category="old">
+
+    <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800"
+         alt="Toyota Land Cruiser">
+
+    <div class="car-info">
+
+        <h3 data-en="Toyota Land Cruiser"
+            data-am="ቶዮታ ላንድ ክሩዘር">
+            Toyota Land Cruiser
+        </h3>
+
+        <p data-en="Year: 2005" data-am="ዓመት፦ 2005">Year: 2005</p>
+
+        <p data-en="Condition: Good" data-am="ሁኔታ፦ ጥሩ">Condition: Good</p>
+
+        <p data-en="Transmission: Manual" data-am="ማርሽ፦ ማንዋል">Transmission: Manual</p>
+
+        <h4>1,800,000 ETB</h4>
+
+        <button class="details-button view-details"
+            data-name="Toyota Land Cruiser"
+            data-year="2005"
+            data-price="1800000"
+            data-mileage="120,000 km"
+            data-transmission="Manual"
+            data-fuel="Diesel"
+            data-condition="Good"
+            data-image="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800"
+            data-en="View Details"
+            data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+
+    </div>
+</div>
+
+<!-- OLD MODEL CAR 2: MERCEDES-BENZ E-CLASS -->
+<div class="car-card" data-category="old">
+
+    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800"
+         alt="Mercedes-Benz E-Class">
+
+    <div class="car-info">
+
+        <h3 data-en="Mercedes-Benz E-Class"
+            data-am="መርሴዲስ ቤንዝ ኢ ክላስ">
+            Mercedes-Benz E-Class
+        </h3>
+
+        <p data-en="Year: 2005" data-am="ዓመት፦ 2005">Year: 2005</p>
+
+        <p data-en="Condition: Good" data-am="ሁኔታ፦ ጥሩ">Condition: Good</p>
+
+        <p data-en="Transmission: Automatic" data-am="ማርሽ፦ አውቶማቲክ">Transmission: Automatic</p>
+
+        <h4>1,500,000 ETB</h4>
+
+        <button class="details-button view-details"
+            data-name="Mercedes-Benz E-Class"
+            data-year="2005"
+            data-price="1500000"
+            data-mileage="150,000 km"
+            data-transmission="Automatic"
+            data-fuel="Petrol"
+            data-condition="Good"
+            data-image="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800"
+            data-en="View Details"
+            data-am="ዝርዝር ይመልከቱ">
+            View Details
+        </button>
+
+    </div>
+</div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+     
+<p id="noResults"
+   data-en="No cars found."
+   data-am="ምንም መኪና አልተገኘም።"
+   hidden>No cars found.</p>
+
+</section>
+
+<!-- ABOUT US SECTION -->
+<section class="about-section" id="about">
+
+    <div class="about-content">
+
+        <p data-en="WHO WE ARE" data-am="እኛ ማን ነን">WHO WE ARE</p>
+
+        <h2 data-en="About Habesha Motors" data-am="ስለ ሀበሻ ሞተርስ">About Habesha Motors</h2>
+
+        <p data-en="Habesha Motors is dedicated to helping customers find quality vehicles in Ethiopia. We make buying your dream car easier, more convenient and reliable."
+           data-am="ሀበሻ ሞተርስ በኢትዮጵያ ጥራት ያላቸውን መኪኖች እንዲያገኙ ደንበኞችን ለመርዳት የተቋቋመ ነው። የህልምዎን መኪና መግዛት ቀላልና አስተማማኝ እናደርጋለን።">
+            Habesha Motors is dedicated to helping customers
+            find quality vehicles in Ethiopia.
+            We make buying your dream car easier,
+            more convenient and reliable.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- MERCEDES PHOTO GALLERY -->
+<div id="carModal" class="car-modal">
+    <div class="modal-content">
+
+        <button class="close-modal" id="closeModal">&times;</button>
+
+        <h2 id="modalCarName">Mercedes-Benz C-Class</h2>
+
+        <img
+            id="mainGalleryImage"
+            src="images/mercedes_c_class_front.png"
+            alt="Mercedes front view"
+            class="main-gallery-image"
+        >
+
+        <div class="gallery-thumbnails">
+            <img src="images/mercedes_c_class_front.png"
+                 alt="Front view"
+                 class="gallery-thumbnail active"
+                 data-image="images/mercedes_c_class_front.png">
+
+            <img src="images/mercedes_c_class_back.png"
+                 alt="Back view"
+                 class="gallery-thumbnail"
+                 data-image="images/mercedes_c_class_back.png">
+
+            <img src="images/mercedes_c_class_interior.png"
+                 alt="Interior view"
+                 class="gallery-thumbnail"
+                 data-image="images/mercedes_c_class_interior.png">
+        </div>
+
+        <div id="modalCarDetails"></div>
+
+    </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+
+    <h2 data-en="Contact Habesha Motors" data-am="የሀበሻ ሞተርስ አድራሻ">
+        Contact Habesha Motors
+    </h2>
+
+    <p data-en="Interested in one of our cars? Get in touch with us."
+       data-am="ከመኪኖቻችን አንዱን ፈልገዋል? ያግኙን።">
+        Interested in one of our cars? Get in touch with us.
+    </p>
+
+    <div class="contact-links">
+
+        <a href="tel:+251900000000"
+           data-en="Call Us" data-am="ይደውሉልን">Call Us</a>
+
+        <a href="https://t.me/YOUR_TELEGRAM_USERNAME">Telegram</a>
+
+        <a href="https://wa.me/251900000000">WhatsApp</a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>HABESHA MOTORS</h3>
+
+    <p data-en="Find Your Dream Car in Ethiopia."
+       data-am="በኢትዮጵያ የህልምዎን መኪና ያግኙ።">
+        Find Your Dream Car in Ethiopia.
+    </p>
+
+    <p data-en="© 2026 Habesha Motors. All Rights Reserved."
+       data-am="© 2026 ሀበሻ ሞተርስ። መብቱ በሕግ የተጠበቀ ነው።">
+        &copy; 2026 Habesha Motors. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habesha Motors | Admin Login</title>
+    <link rel="stylesheet" href="admin-style.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+
+            <div class="language-switch">
+                <button type="button" onclick="changeAdminLanguage('en')">English</button>
+                <button type="button" onclick="changeAdminLanguage('am')">አማርኛ</button>
+            </div>
+
+            <h1>HABESHA MOTORS</h1>
+
+            <p class="subtitle"
+               data-en="Administrator Login"
+               data-am="የአስተዳዳሪ መግቢያ">
+                Administrator Login
+            </p>
+
+            <form id="adminLoginForm">
+
+                <label for="username"
+                       data-en="Username"
+                       data-am="የተጠቃሚ ስም">
+                    Username
+                </label>
+
+                <input type="text" id="username"
+                       data-en-placeholder="Enter your username"
+                       data-am-placeholder="የተጠቃሚ ስምዎን ያስገቡ"
+                       placeholder="Enter your username" required>
+
+                <label for="password"
+                       data-en="Password"
+                       data-am="የይለፍ ቃል">
+                    Password
+                </label>
+
+                <input type="password" id="password"
+                       data-en-placeholder="Enter your password"
+                       data-am-placeholder="የይለፍ ቃልዎን ያስገቡ"
+                       placeholder="Enter your password" required>
+
+                <button type="submit"
+                        data-en="LOGIN"
+                        data-am="ግባ">
+                    LOGIN
+                </button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+            <a href="index.html" class="back-link"
+               data-en="Back to Website"
+               data-am="ወደ ድረ-ገጹ ተመለስ">
+                Back to Website
+            </a>
+
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

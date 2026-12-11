@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habesha Motors | Admin Dashboard</title>
+    <link rel="stylesheet" href="admin-style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2>HABESHA MOTORS</h2>
+
+        <p class="admin-label"
+           data-en="ADMIN PANEL"
+           data-am="የአስተዳዳሪ ፓነል">
+            ADMIN PANEL
+        </p>
+
+        <nav>
+            <a href="#overview" data-en="Dashboard" data-am="ዳሽቦርድ">Dashboard</a>
+            <a href="#cars" data-en="Manage Cars" data-am="መኪናዎችን ያስተዳድሩ">Manage Cars</a>
+            <a href="#add-car" data-en="Add New Car" data-am="አዲስ መኪና ያክሉ">Add New Car</a>
+            <a href="#orders" data-en="Manage Orders" data-am="ትዕዛዞችን ያስተዳድሩ">Manage Orders</a>
+            <a href="#customers" data-en="Customers" data-am="ደንበኞች">Customers</a>
+            <a href="#messages" data-en="Messages" data-am="መልዕክቶች">Messages</a>
+            <a href="#settings" data-en="Settings" data-am="ቅንብሮች">Settings</a>
+        </nav>
+
+        <a href="admin-login.html" class="logout-link"
+           data-en="Logout"
+           data-am="ውጣ">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+
+            <div>
+                <h1 data-en="Dashboard Overview"
+                    data-am="የዳሽቦርድ አጠቃላይ እይታ">
+                    Dashboard Overview
+                </h1>
+
+                <p data-en="Welcome to Habesha Motors Admin Panel"
+                   data-am="ወደ ሀበሻ ሞተርስ አስተዳዳሪ ፓነል እንኳን በደህና መጡ">
+                    Welcome to Habesha Motors Admin Panel
+                </p>
+            </div>
+
+            <div class="language-switch">
+                <button type="button" onclick="changeAdminLanguage('en')">English</button>
+                <button type="button" onclick="changeAdminLanguage('am')">አማርኛ</button>
+            </div>
+
+        </header>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-container" id="overview">
+
+            <div class="stat-card">
+                <h3 data-en="Total Cars" data-am="ጠቅላላ መኪኖች">Total Cars</h3>
+                <h2>9</h2>
+            </div>
+
+           <div class="stat-card">
+    <h3 data-en="Total Cars" data-am="ጠቅላላ መኪናዎች">Total Cars</h3>
+    <h2 id="totalCarsCount">0</h2>
+</div>
+
+            <div class="stat-card">
+                <h3 data-en="Customers" data-am="ደንበኞች">Customers</h3>
+                <h2>0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3 data-en="Messages" data-am="መልዕክቶች">Messages</h3>
+                <h2>0</h2>
+            </div>
+
+        </section>
+
+
+<!-- MANAGE CARS SECTION -->
+<section class="manage-cars-section" id="cars">
+
+    <div class="section-heading">
+        <div>
+            <h2 data-en="Manage Cars"
+                data-am="መኪናዎችን ያስተዳድሩ">
+                Manage Cars
+            </h2>
+
+            <p data-en="View and manage your car listings"
+               data-am="የመኪና ዝርዝሮችን ይመልከቱ እና ያስተዳድሩ">
+                View and manage your car listings
+            </p>
+        </div>
+    </div>
+
+    <div class="cars-table-container">
+
+        <table class="cars-table">
+
+            <thead>
+                <tr>
+                  <th data-en="Car Name" data-am="የመኪና ስም">Car Name</th>
+<th data-en="Year" data-am="ዓመት">Year</th>
+<th data-en="Price (ETB)" data-am="ዋጋ (ብር)">Price (ETB)</th>
+<th data-en="Mileage" data-am="ርቀት">Mileage</th>
+<th data-en="Category" data-am="ምድብ">Category</th>
+<th data-en="Status" data-am="ሁኔታ">Status</th>
+<th data-en="Actions" data-am="ተግባራት">Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Mercedes-Benz C-Class</td>
+                    <td>2022</td>
+                    <td data-en="Modern" data-am="ዘመናዊ">Modern</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+                <tr>
+                    <td>Toyota Camry</td>
+                    <td>2021</td>
+                    <td data-en="Modern" data-am="ዘመናዊ">Modern</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+                <tr>
+                    <td>Chevrolet Camaro</td>
+                    <td>2023</td>
+                    <td data-en="Modern" data-am="ዘመናዊ">Modern</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+                <tr>
+                    <td>Toyota Corolla</td>
+                    <td>2022</td>
+                    <td data-en="Modern" data-am="ዘመናዊ">Modern</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+                <tr>
+                    <td>Toyota Land Cruiser</td>
+                    <td>2023</td>
+                    <td data-en="Modern" data-am="ዘመናዊ">Modern</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+                <tr>
+                    <td>Toyota RAV4</td>
+                    <td>2022</td>
+                    <td data-en="Modern" data-am="ዘመናዊ">Modern</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+                <tr>
+                    <td>Hyundai Tucson</td>
+                    <td>2023</td>
+                    <td data-en="Modern" data-am="ዘመናዊ">Modern</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+                <tr>
+                    <td>BMW 3 Series</td>
+                    <td>2022</td>
+                    <td data-en="Modern" data-am="ዘመናዊ">Modern</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+                <tr>
+                    <td>Kia Sportage</td>
+                    <td>2023</td>
+                    <td data-en="Modern" data-am="ዘመናዊ">Modern</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+                <tr>
+                    <td>Toyota Land Cruiser</td>
+                    <td>2005</td>
+                    <td data-en="Old Model" data-am="የቆየ ሞዴል">Old Model</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+                <tr>
+                    <td>Mercedes-Benz E-Class</td>
+                    <td>2005</td>
+                    <td data-en="Old Model" data-am="የቆየ ሞዴል">Old Model</td>
+                    <td data-en="Listed" data-am="ተዘርዝሯል">Listed</td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
+
+</section>
+
+<!-- ADD NEW CAR SECTION -->
+<section class="add-car-section" id="add-car">
+
+    <div class="section-heading">
+        <h2 data-en="Add New Car"
+            data-am="አዲስ መኪና ያክሉ">
+            Add New Car
+        </h2>
+
+        <p data-en="Enter the details of the new vehicle"
+           data-am="የአዲሱን መኪና መረጃ ያስገቡ">
+            Enter the details of the new vehicle
+        </p>
+    </div>
+
+    <form id="addCarForm">
+
+        <div class="car-form-grid">
+
+            <div class="form-group">
+                <label data-en="Car Name" data-am="የመኪና ስም">Car Name</label>
+                <input type="text" placeholder="Enter car name" required>
+            </div>
+
+            <div class="form-group">
+                <label data-en="Model Year" data-am="የሞዴል ዓመት">Model Year</label>
+                <input type="number" min="1900" max="2026" placeholder="e.g. 2022" required>
+            </div>
+
+            <div class="form-group">
+                <label data-en="Price (ETB)" data-am="ዋጋ (ብር)">Price (ETB)</label>
+                <input type="number" min="0" placeholder="Enter price" required>
+            </div>
+
+            <div class="form-group">
+                <label data-en="Mileage" data-am="የተጓዘበት ርቀት">Mileage</label>
+                <input type="text" placeholder="e.g. 50,000 km" required>
+            </div>
+
+            <div class="form-group">
+                <label data-en="Transmission" data-am="የማርሽ ዓይነት">Transmission</label>
+                <select required>
+                    <option value="" data-en="Select transmission" data-am="የማርሽ ዓይነት ይምረጡ">Select transmission</option>
+                    <option>Automatic</option>
+                    <option>Manual</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label data-en="Fuel Type" data-am="የነዳጅ ዓይነት">Fuel Type</label>
+                <select required>
+                    <option value="" data-en="Select fuel" data-am="ነዳጅ ይምረጡ">Select fuel</option>
+                    <option>Petrol</option>
+                    <option>Diesel</option>
+                    <option>Hybrid</option>
+                    <option>Electric</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label data-en="Condition" data-am="ሁኔታ">Condition</label>
+                <select required>
+                    <option value="" data-en="Select condition" data-am="ሁኔታ ይምረጡ">Select condition</option>
+                    <option>Excellent</option>
+                    <option>Good</option>
+                    <option>Fair</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label data-en="Car Category" data-am="የመኪና ምድብ">Car Category</label>
+                <select required>
+                    <option value="" data-en="Select category" data-am="ምድብ ይምረጡ">Select category</option>
+                    <option value="modern">Modern Model</option>
+                    <option value="old">Old Model</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="form-group image-upload">
+            <label data-en="Car Pictures" data-am="የመኪና ፎቶዎች">Car Pictures</label>
+
+            <p data-en="Upload front, back and interior pictures"
+               data-am="የፊት፣ የኋላ እና የውስጥ ፎቶዎችን ይጫኑ">
+                Upload front, back and interior pictures
+            </p>
+
+            <input type="file" accept="image/*" multiple>
+        </div>
+
+        <button type="submit" class="add-car-button"
+                data-en="Add Car"
+                data-am="መኪና ያክሉ">
+            Add Car
+        </button>
+
+        <p id="carFormMessage"></p>
+
+    </form>
+
+</section>
+
+<!-- MANAGE ORDERS SECTION -->
+<section class="manage-orders-section" id="orders">
+
+    <div class="section-heading">
+        <h2 data-en="Manage Orders" data-am="ትዕዛዞችን ያስተዳድሩ">
+            Manage Orders
+        </h2>
+
+        <p data-en="View and manage customer car orders"
+           data-am="የደንበኞችን የመኪና ትዕዛዞች ይመልከቱ እና ያስተዳድሩ">
+            View and manage customer car orders
+        </p>
+    </div>
+
+    <div class="cars-table-container">
+
+        <table class="cars-table">
+
+            <thead>
+                <tr>
+                    <th data-en="Customer" data-am="ደንበኛ">Customer</th>
+                    <th data-en="Car Name" data-am="የመኪና ስም">Car Name</th>
+                    <th data-en="Phone" data-am="ስልክ">Phone</th>
+                    <th data-en="Order Date" data-am="የትዕዛዝ ቀን">Order Date</th>
+                    <th data-en="Status" data-am="ሁኔታ">Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td colspan="5" data-en="No orders available yet."
+                        data-am="እስካሁን ምንም ትዕዛዝ የለም።">
+                        No orders available yet.
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+        <!-- RECENT ACTIVITY -->
+        <section class="dashboard-section">
+
+            <h2 data-en="Welcome to Your Admin Dashboard"
+                data-am="ወደ አስተዳዳሪ ዳሽቦርድዎ እንኳን በደህና መጡ">
+                Welcome to Your Admin Dashboard
+            </h2>
+
+            <p data-en="Use the sidebar to manage your cars, orders and customers."
+               data-am="መኪናዎችን፣ ትዕዛዞችን እና ደንበኞችን ለማስተዳደር የጎን ምናሌውን ይጠቀሙ።">
+                Use the sidebar to manage your cars, orders and customers.
+            </p>
+
+        </section>
+
+<!-- MANAGE CUSTOMERS SECTION -->
+<section class="manage-customers-section" id="customers">
+
+    <div class="section-heading">
+        <h2 data-en="Manage Customers" data-am="ደንበኞችን አስተዳድር">Manage Customers</h2>
+        <p data-en="View registered customers"
+           data-am="የተመዘገቡ ደንበኞችን ይመልከቱ">
+           View registered customers
+        </p>
+    </div>
+
+    <div class="cars-table-container">
+        <table class="cars-table">
+            <thead>
+                <tr>
+                    <th>Customer ID</th>
+                    <th data-en="Customer Name" data-am="የደንበኛ ስም">Customer Name</th>
+                    <th>Email</th>
+                    <th data-en="Phone" data-am="ስልክ">Phone</th>
+                    <th data-en="Registration Date" data-am="የተመዘገቡበት ቀን">Registration Date</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td colspan="5" style="text-align:center;">
+                        No customers available yet.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</section>
+
+<!-- MANAGE MESSAGES SECTION -->
+<section class="manage-messages-section" id="messages">
+
+    <div class="section-heading">
+        <h2 data-en="Manage Messages" data-am="መልዕክቶችን አስተዳድር">Manage Messages</h2>
+        <p data-en="View messages sent by customers"
+           data-am="ከደንበኞች የተላኩ መልዕክቶችን ይመልከቱ">
+           View messages sent by customers
+        </p>
+    </div>
+
+    <div class="cars-table-container">
+        <table class="cars-table">
+            <thead>
+                <tr>
+                    <th data-en="Message ID" data-am="የመልዕክት መለያ">Message ID</th>
+                    <th data-en="Customer Name" data-am="የደንበኛ ስም">Customer Name</th>
+                    <th data-en="Email" data-am="ኢሜይል">Email</th>
+                    <th data-en="Message" data-am="መልዕክት">Message</th>
+                    <th data-en="Date" data-am="ቀን">Date</th>
+                    <th data-en="Status" data-am="ሁኔታ">Status</th>
+
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td colspan="6" style="text-align:center;">
+                        No messages available yet.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</section>
+
+<!-- SETTINGS SECTION -->
+<section class="settings-section" id="settings">
+
+    <div class="section-heading">
+        <h2 data-en="Website Settings" data-am="የድረ-ገጽ ቅንብሮች">Website Settings</h2>
+        <p data-en="Manage your website information"
+           data-am="የድረ-ገጽዎን መረጃ ያስተዳድሩ">
+           Manage your website information
+        </p>
+    </div>
+
+    <form class="settings-form">
+
+        <div class="form-group">
+            <label data-en="Website Name" data-am="የድረ-ገጽ ስም">Website Name</label>
+            <input type="text" value="Habesha Motors">
+        </div>
+
+        <div class="form-group">
+            <label data-en="Contact Email" data-am="የእውቂያ ኢሜይል">Contact Email</label>
+            <input type="email" placeholder="example@gmail.com">
+        </div>
+
+        <div class="form-group">
+            <label data-en="Contact Phone" data-am="የእውቂያ ስልክ">Contact Phone</label>
+            <input type="tel" placeholder="+251 9XXXXXXXX">
+        </div>
+
+        <div class="form-group">
+            <label data-en="Website Location" data-am="የድረ-ገጽ አድራሻ">Website Location</label>
+            <input type="text" placeholder="Ethiopia">
+        </div>
+
+        <button type="button" class="add-car-button"
+                data-en="Save Settings" data-am="ቅንብሮችን አስቀምጥ">
+            Save Settings
+        </button>
+
+        <p style="margin-top:15px; color:#777;">
+            Settings are for display only. Saving will be connected later.
+        </p>
+
+    </form>
+
+</section>
+
+    </main>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
